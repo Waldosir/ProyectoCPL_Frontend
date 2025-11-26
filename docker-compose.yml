@@ -1,0 +1,7 @@
+services:
+  vite-app:
+    container_name: frontend-medico-ivte
+    build: .
+    ports:
+      - "8080:3000" # Entras por el 8080, el contenedor escucha en el 3000
+    restart: always
